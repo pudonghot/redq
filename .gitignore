@@ -1,0 +1,9 @@
+.*
+*.log
+*.iml
+*.out
+*.test
+*.prof
+!.gitignore
+!.gitkeep
+!.editorconfig 
